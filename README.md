@@ -2,12 +2,12 @@
 AI 驱动的水质监测与智能决策平台，面向自来水厂水质净化场景，提供时序预测、智能诊断、加药决策与智能问答功能。
 
 ## 核心功能
- 模块              功能描述 
- 🔮 水质时序预测   基于 TimeMosaic 模型预测水质指标趋势，支撑加药决策 
- 💬 智能问答       集成大模型 API，支持水质数据智能分析与问答 
- 📊 数据可视化     多维度数据面板，实时监控水质、设备健康与能耗 
- ⚡ 实时推理       ONNX 轻量化模型，浏览器端低延迟推理（<100ms） 
- 💻 桌面端交付     Electron 封装，支持 Windows 桌面端独立运行 
+ |模块              |功能描述 
+ |🔮 水质时序预测   |基于 TimeMosaic 模型预测水质指标趋势，支撑加药决策 
+ |💬 智能问答       |集成大模型 API，支持水质数据智能分析与问答 
+ |📊 数据可视化     |多维度数据面板，实时监控水质、设备健康与能耗 
+ |⚡ 实时推理       |ONNX 轻量化模型，浏览器端低延迟推理（<100ms） 
+ |💻 桌面端交付     |Electron 封装，支持 Windows 桌面端独立运行 
 
 ## 技术栈
  后端：Python + Flask + RESTful API
@@ -24,7 +24,7 @@ pip install -r requirements.txt
 python server.py
 
 # 3. 打开前端页面
-# 直接打开 smart_water_system.html 或使用 Electron 客户端
+直接打开 smart_water_system.html 或使用 Electron 客户端
 
 <img width="3038" height="1832" alt="image" src="https://github.com/user-attachments/assets/73d837c4-d858-4953-987f-99b137245bed" />
 <img width="3058" height="1812" alt="image" src="https://github.com/user-attachments/assets/0675aca0-338d-4656-87a0-6b047028cd6e" />
